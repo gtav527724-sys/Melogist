@@ -13,3 +13,11 @@ captures/
 *.aab
 *.ap_
 *.dex
+
+# Local signing credentials and private keys
+keystore.properties
+keystore/
+*.jks
+*.keystore
+*.p12
+*.pfx

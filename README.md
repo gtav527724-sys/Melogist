@@ -60,3 +60,5 @@ storePassword=YOUR_STORE_PASSWORD
 keyAlias=auraglass_ultramusic
 keyPassword=YOUR_KEY_PASSWORD
 ```
+
+Keep `keystore.properties` and your keystore files private. They are excluded by `.gitignore`; never commit real passwords or signing keys.

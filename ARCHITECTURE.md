@@ -1,4 +1,4 @@
-# Octavia (`v3.2.1`) — Architecture & Technical Guide
+# Melogist — Architecture & Technical Guide
 
 ## 1. Zero-Skip Worldwide Direct Streaming Mesh
 - **8 Regional Direct Audio PoPs** (`US`, `GB`, `SG`, `AE`, `PK`, `IN`, `DE`, `JP`) raced in parallel alongside **JioSaavn Global v4 (`320k`/`160k`/`96k` AAC)**, **Saavn Cloudflare Global Edge Mirror (`saavn.sumit.co`)**, and **3 Global Audius CDN Discovery Nodes**.

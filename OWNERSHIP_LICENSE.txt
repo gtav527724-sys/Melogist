@@ -1,6 +1,6 @@
 PROPRIETARY OWNERSHIP & COMMERCIAL RIGHTS STATEMENT
 
-Project Title: RAZA'S PROJECT (Android Application & Source Code)
+Project Title: Melogist (Android Application & Source Code)
 Package Identifier: com.ultramusic.player
 Owner: Raza
 

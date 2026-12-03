@@ -1,4 +1,4 @@
-# RAZA'S PROJECT — Android Music Player
+# Melogist — Android Music Player
 
 Native Android music player built with Kotlin, Jetpack Compose, and AndroidX Media3 (`ExoPlayer`).
 

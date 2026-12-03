@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "RazasProject"
+rootProject.name = "Melogist"
 include(":app")

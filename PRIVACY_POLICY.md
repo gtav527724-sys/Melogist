@@ -1,8 +1,8 @@
-# Privacy Policy — RAZA'S PROJECT
+# Privacy Policy — Melogist
 
 **Effective Date:** November 2026
 
-**RAZA'S PROJECT** respects user privacy.
+**Melogist** respects user privacy.
 
 1. **Local Storage Only:** Playlists, favorite tracks, theme customizations, and playback preferences are stored locally on your device.
 2. **No Account Required:** You do not need to register or share personal identity details (name, email, phone number, or contacts) to use the app.

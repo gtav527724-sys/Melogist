@@ -4,7 +4,7 @@ This project is pre-configured to meet Google Play Console technical requirement
 
 ## Option A — Upload the Pre-Built Signed `.aab` Directly
 1. Sign in to [Google Play Console](https://play.google.com/console).
-2. Click **Create app**, enter **`𝑹𝑨𝒁𝑨'𝑺 𝑷𝒓𝒐𝒋𝒆𝒄𝒕`**, select **App**, and choose **Free** (or Paid).
+2. Click **Create app**, enter **`Melogist`**, select **App**, and choose **Free** (or Paid).
 3. Complete the **App content** questionnaires:
    - **Privacy Policy**: Host `PRIVACY_POLICY.md` (e.g., on GitHub Pages or Google Sites) and paste the URL.
    - **Foreground Service Permission (`FOREGROUND_SERVICE_MEDIA_PLAYBACK`)**: Select *Audio / Music playback while the app is in the background or screen is off*.

@@ -49,16 +49,3 @@ Output: `app/build/outputs/bundle/release/app-release.aab`
 ```bash
 ./gradlew assembleRelease
 ```
-Output: `app/build/outputs/apk/release/app-release.apk`
-
-## Signing Configuration
-
-Create or edit `keystore.properties` in the project root:
-```properties
-storeFile=keystore/auraglass-release.jks
-storePassword=YOUR_STORE_PASSWORD
-keyAlias=auraglass_ultramusic
-keyPassword=YOUR_KEY_PASSWORD
-```
-
-Keep `keystore.properties` and your keystore files private. They are excluded by `.gitignore`; never commit real passwords or signing keys.
